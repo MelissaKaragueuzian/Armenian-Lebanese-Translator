@@ -1,0 +1,32 @@
+# Visual Studio and generated outputs
+.vs/
+[Bb]in/
+[Oo]bj/
+TestResults/
+Verification-*/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Local accounts, history, and secrets
+/Requirements.pdf
+/ArmenianLebaneseTranslator/Data/
+Users.csv
+Profiles.json
+Profiles.json.*
+.env
+.env.*
+*.pfx
+*.snk
+
+# The project needs only the pinned .NET Framework DLL and license
+/ArmenianLebaneseTranslator/packages/*
+!/ArmenianLebaneseTranslator/packages/Newtonsoft.Json.13.0.3/
+/ArmenianLebaneseTranslator/packages/Newtonsoft.Json.13.0.3/*
+!/ArmenianLebaneseTranslator/packages/Newtonsoft.Json.13.0.3/LICENSE.md
+!/ArmenianLebaneseTranslator/packages/Newtonsoft.Json.13.0.3/lib/
+/ArmenianLebaneseTranslator/packages/Newtonsoft.Json.13.0.3/lib/*
+!/ArmenianLebaneseTranslator/packages/Newtonsoft.Json.13.0.3/lib/net45/
+/ArmenianLebaneseTranslator/packages/Newtonsoft.Json.13.0.3/lib/net45/*
+!/ArmenianLebaneseTranslator/packages/Newtonsoft.Json.13.0.3/lib/net45/Newtonsoft.Json.dll

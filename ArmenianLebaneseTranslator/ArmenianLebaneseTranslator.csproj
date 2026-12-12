@@ -1,0 +1,175 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{6EB22C65-0288-4B33-86E8-E143679A25E1}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>ArmenianLebaneseTranslator</RootNamespace>
+    <AssemblyName>ArmenianLebaneseTranslator</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>packages\Newtonsoft.Json.13.0.3\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Forms\Choice_Form.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Choice_Form.Designer.cs">
+      <DependentUpon>Choice_Form.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\LearningCategories\Color_Form.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\LearningCategories\Color_Form.Designer.cs">
+      <DependentUpon>Color_Form.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\LearningCategories\Day_Months_Season_Form.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\LearningCategories\Day_Months_Season_Form.Designer.cs">
+      <DependentUpon>Day_Months_Season_Form.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Learning_Form.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Learning_Form.Designer.cs">
+      <DependentUpon>Learning_Form.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Login_Form.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Login_Form.Designer.cs">
+      <DependentUpon>Login_Form.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Sign_up_Forms.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Sign_up_Forms.Designer.cs">
+      <DependentUpon>Sign_up_Forms.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Translator_Form.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Translator_Form.Designer.cs">
+      <DependentUpon>Translator_Form.cs</DependentUpon>
+    </Compile>
+    <None Include="Classes\Methods.cs" />
+    <Compile Include="Classes\Program.cs" />
+    <Compile Include="Classes\Phrasebook.cs" />
+    <Compile Include="Classes\ProfileStore.cs" />
+    <Compile Include="Forms\FormNavigation.cs" />
+    <Compile Include="Forms\TranslationHistory_Form.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\TranslationHistory_Form.Designer.cs">
+      <DependentUpon>TranslationHistory_Form.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <None Include="Classes\History.cs" />
+    <None Include="Classes\Users.cs" />
+    <EmbeddedResource Include="Forms\Choice_Form.resx">
+      <DependentUpon>Choice_Form.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\LearningCategories\Color_Form.resx">
+      <DependentUpon>Color_Form.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\LearningCategories\Day_Months_Season_Form.resx">
+      <DependentUpon>Day_Months_Season_Form.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Learning_Form.resx">
+      <DependentUpon>Learning_Form.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Login_Form.resx">
+      <DependentUpon>Login_Form.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Sign_up_Forms.resx">
+      <DependentUpon>Sign_up_Forms.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Translator_Form.resx">
+      <DependentUpon>Translator_Form.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\TranslationHistory_Form.resx">
+      <DependentUpon>TranslationHistory_Form.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\eyeofpassword.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\eyesofpassword.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Learning_Mode.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Translate_Logo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Months.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Color_Category.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Four Season.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Months1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Days.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
